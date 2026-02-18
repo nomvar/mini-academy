@@ -1,0 +1,398 @@
+{
+  "courses": [
+    {
+      "id": "1",
+      "title": "HTML5 & Семантика",
+      "description": "Основы современной верстки, доступности и SEO-оптимизации структуры сайта.",
+      "category": "Frontend",
+      "price": 1500,
+      "isFavorite": false,
+      "image": "https://picsum.photos/seed/html/400/250",
+      "curriculum": [
+        {
+          "id": "h1",
+          "title": "Введение в веб",
+          "lessons": [
+            "Как работает браузер",
+            "Структура HTML документа",
+            "Doctype и Meta-теги"
+          ]
+        },
+        {
+          "id": "h2",
+          "title": "Текстовая разметка",
+          "lessons": [
+            "Заголовки и параграфы",
+            "Списки и цитаты",
+            "Спецсимволы"
+          ]
+        },
+        {
+          "id": "h3",
+          "title": "Семантика и доступность",
+          "lessons": [
+            "Main, Nav, Footer, Article",
+            "Роли ARIA",
+            "Зачем нужна семантика?"
+          ]
+        },
+        {
+          "id": "h4",
+          "title": "Формы и ввод",
+          "lessons": [
+            "Типы Input",
+            "Валидация нативными средствами",
+            "Select и Datalist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "CSS3 Flexbox & Grid",
+      "description": "Полный гид по созданию адаптивных сеток и современных интерфейсов без костылей.",
+      "category": "Frontend",
+      "price": 2000,
+      "isFavorite": false,
+      "image": "https://picsum.photos/seed/css/400/250",
+      "curriculum": [
+        {
+          "id": "c1",
+          "title": "Основы стилей",
+          "lessons": [
+            "Селекторы и каскад",
+            "Блочная модель (Box Model)",
+            "Единицы измерения px, rem, em"
+          ]
+        },
+        {
+          "id": "c2",
+          "title": "Flexbox Layout",
+          "lessons": [
+            "Flex-container свойства",
+            "Выравнивание по осям",
+            "Flex-grow и Flex-shrink"
+          ]
+        },
+        {
+          "id": "c3",
+          "title": "Grid Layout",
+          "lessons": [
+            "Создание колонок и рядов",
+            "Grid-areas",
+            "Функция repeat и minmax"
+          ]
+        },
+        {
+          "id": "c4",
+          "title": "Адаптивность",
+          "lessons": [
+            "Media-queries",
+            "Mobile First подход",
+            "Работа с изображениями (object-fit)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "JavaScript (ES6+)",
+      "description": "Глубокое погружение в движок JS: от простых переменных до замыканий и асинхронности.",
+      "category": "Frontend",
+      "price": 4000,
+      "isFavorite": false,
+      "image": "https://picsum.photos/seed/js/400/250",
+      "curriculum": [
+        {
+          "id": "j1",
+          "title": "Базовый синтаксис",
+          "lessons": [
+            "Let/Const",
+            "Типы данных",
+            "Операторы сравнения"
+          ]
+        },
+        {
+          "id": "j2",
+          "title": "Функции и Объекты",
+          "lessons": [
+            "Arrow functions",
+            "Методы объектов",
+            "Деструктуризация"
+          ]
+        },
+        {
+          "id": "j3",
+          "title": "Массивы",
+          "lessons": [
+            "Map, Filter, Reduce",
+            "Мутирующие и не мутирующие методы"
+          ]
+        },
+        {
+          "id": "j4",
+          "title": "Асинхронность",
+          "lessons": [
+            "Event Loop",
+            "Promises",
+            "Async / Await",
+            "Fetch API"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "React.js для профи",
+      "description": "Компонентный подход, управление состоянием и оптимизация рендеринга.",
+      "category": "Frontend",
+      "price": 5500,
+      "isFavorite": false,
+      "image": "https://picsum.photos/seed/react/400/250",
+      "curriculum": [
+        {
+          "id": "r1",
+          "title": "Основы React",
+          "lessons": [
+            "JSX синтаксис",
+            "Функциональные компоненты",
+            "Props и композиция"
+          ]
+        },
+        {
+          "id": "r2",
+          "title": "Управление состоянием",
+          "lessons": [
+            "useState",
+            "Жизненный цикл с useEffect",
+            "Поднятие стейта"
+          ]
+        },
+        {
+          "id": "r3",
+          "title": "Формы и события",
+          "lessons": [
+            "Управляемые компоненты",
+            "Обработка кликов и ввода"
+          ]
+        },
+        {
+          "id": "r4",
+          "title": "Навигация",
+          "lessons": [
+            "React Router",
+            "Параметры URL",
+            "Защищенные роуты"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "SQL & Базы данных",
+      "description": "Научитесь проектировать базы данных и писать запросы, которые работают быстро.",
+      "category": "Backend",
+      "price": 3000,
+      "isFavorite": false,
+      "image": "https://picsum.photos/seed/sql/400/250",
+      "curriculum": [
+        {
+          "id": "s1",
+          "title": "Основы реляционных БД",
+          "lessons": [
+            "Таблицы и типы полей",
+            "Первичные ключи",
+            "Установка PostgreSQL/MySQL"
+          ]
+        },
+        {
+          "id": "s2",
+          "title": "Манипуляция данными",
+          "lessons": [
+            "Insert, Update, Delete",
+            "Транзакции"
+          ]
+        },
+        {
+          "id": "s3",
+          "title": "Выборка данных",
+          "lessons": [
+            "Where, Order by, Limit",
+            "Агрегатные функции (Sum, Avg)"
+          ]
+        },
+        {
+          "id": "s4",
+          "title": "Связи (Joins)",
+          "lessons": [
+            "Inner Join",
+            "Left/Right Join",
+            "Отношения One-to-Many"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Python: Быстрый старт",
+      "description": "Универсальный язык для веба, автоматизации и анализа данных.",
+      "category": "Backend",
+      "price": 3500,
+      "isFavorite": false,
+      "image": "https://picsum.photos/seed/python/400/250",
+      "curriculum": [
+        {
+          "id": "p1",
+          "title": "Основы Python",
+          "lessons": [
+            "Синтаксис и отступы",
+            "Числа и строки",
+            "Списки и кортежи"
+          ]
+        },
+        {
+          "id": "p2",
+          "title": "Управляющие конструкции",
+          "lessons": [
+            "If / Else",
+            "Циклы For и While",
+            "Обработка ошибок try/except"
+          ]
+        },
+        {
+          "id": "p3",
+          "title": "Словари и Множества",
+          "lessons": [
+            "Методы Dict",
+            "Уникальные значения Set",
+            "List Comprehension"
+          ]
+        },
+        {
+          "id": "p4",
+          "title": "Работа с окружением",
+          "lessons": [
+            "Виртуальные окружения venv",
+            "Установка библиотек через pip"
+          ]
+        }
+      ]
+    }
+  ],
+  "cart": [
+    {
+      "id": "1",
+      "title": "HTML5 & Семантика",
+      "description": "Основы современной верстки, доступности и SEO-оптимизации структуры сайта.",
+      "category": "Frontend",
+      "price": 1500,
+      "isFavorite": true,
+      "image": "https://picsum.photos/seed/html/400/250",
+      "curriculum": [
+        {
+          "id": "h1",
+          "title": "Введение в веб",
+          "lessons": [
+            "Как работает браузер",
+            "Структура HTML документа",
+            "Doctype и Meta-теги"
+          ]
+        },
+        {
+          "id": "h2",
+          "title": "Текстовая разметка",
+          "lessons": [
+            "Заголовки и параграфы",
+            "Списки и цитаты",
+            "Спецсимволы"
+          ]
+        },
+        {
+          "id": "h3",
+          "title": "Семантика и доступность",
+          "lessons": [
+            "Main, Nav, Footer, Article",
+            "Роли ARIA",
+            "Зачем нужна семантика?"
+          ]
+        },
+        {
+          "id": "h4",
+          "title": "Формы и ввод",
+          "lessons": [
+            "Типы Input",
+            "Валидация нативными средствами",
+            "Select и Datalist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "CSS3 Flexbox & Grid",
+      "description": "Полный гид по созданию адаптивных сеток и современных интерфейсов без костылей.",
+      "category": "Frontend",
+      "price": 2000,
+      "isFavorite": true,
+      "image": "https://picsum.photos/seed/css/400/250",
+      "curriculum": [
+        {
+          "id": "c1",
+          "title": "Основы стилей",
+          "lessons": [
+            "Селекторы и каскад",
+            "Блочная модель (Box Model)",
+            "Единицы измерения px, rem, em"
+          ]
+        },
+        {
+          "id": "c2",
+          "title": "Flexbox Layout",
+          "lessons": [
+            "Flex-container свойства",
+            "Выравнивание по осям",
+            "Flex-grow и Flex-shrink"
+          ]
+        },
+        {
+          "id": "c3",
+          "title": "Grid Layout",
+          "lessons": [
+            "Создание колонок и рядов",
+            "Grid-areas",
+            "Функция repeat и minmax"
+          ]
+        },
+        {
+          "id": "c4",
+          "title": "Адаптивность",
+          "lessons": [
+            "Media-queries",
+            "Mobile First подход",
+            "Работа с изображениями (object-fit)"
+          ]
+        }
+      ]
+    }
+  ],
+  "poll": {
+    "question": "Какое направление вам интереснее всего сейчас?",
+    "options": [
+      {
+        "id": 1,
+        "text": "Frontend",
+        "votes": 50
+      },
+      {
+        "id": 2,
+        "text": "Backend",
+        "votes": 35
+      },
+      {
+        "id": 3,
+        "text": "Data Science",
+        "votes": 15
+      }
+    ]
+  }
+}
